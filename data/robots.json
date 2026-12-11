@@ -1,6 +1,6 @@
 {
   "source": "https://www.kress.com/en-us/robotic-lawn-mowers/",
-  "checkedAt": "2026-12-10T01:13:51.218Z",
+  "checkedAt": "2026-12-11T04:02:04.148Z",
   "count": 16,
   "robots": [
     {
@@ -152,7 +152,7 @@
         "RTKⁿ satellite navigation"
       ],
       "price": 1050.99,
-      "wasPrice": 2099.99,
+      "wasPrice": null,
       "inStock": true,
       "url": "https://www.kress.com/en-us/kress-rtk%e2%81%bf-%c2%bc-acre-robotic-lawn-mower-kr161/",
       "image": "https://www.kress.com/wp-content/plugins/woocommerce-onpage/storage/cache/08e16babd3fd5686464d9f2a1954246d6254ad4d.png/KR172_list.png",
@@ -167,7 +167,7 @@
         "RTKⁿ satellite navigation"
       ],
       "price": 1249.99,
-      "wasPrice": 2499.99,
+      "wasPrice": null,
       "inStock": true,
       "url": "https://www.kress.com/en-us/kress-rtk%e2%81%bf-%c2%bd-acre-robotic-lawn-mower-kr172/",
       "image": "https://www.kress.com/wp-content/plugins/woocommerce-onpage/storage/cache/08e16babd3fd5686464d9f2a1954246d6254ad4d.png/KR172_list.png",
@@ -183,7 +183,7 @@
         "Obstacle avoidance"
       ],
       "price": 1499.99,
-      "wasPrice": 2999.99,
+      "wasPrice": null,
       "inStock": true,
       "url": "https://www.kress.com/en-us/kress-rtk%e2%81%bf-%c2%be-acre-robotic-lawn-mower-with-oas-obstacle-avoidance-system-kr173/",
       "image": "https://www.kress.com/wp-content/plugins/woocommerce-onpage/storage/cache/709ea4910f97137471e3e0d7d5f89427df3e7a4d.png/KR173%20KR174_list.png",
@@ -199,7 +199,7 @@
         "Obstacle avoidance"
       ],
       "price": 1749.99,
-      "wasPrice": 3499.99,
+      "wasPrice": null,
       "inStock": true,
       "url": "https://www.kress.com/en-us/kress-rtk%e2%81%bf-1%c2%bc-acre-robotic-lawn-mower-with-oas-obstacle-avoidance-system-kr174/",
       "image": "https://www.kress.com/wp-content/plugins/woocommerce-onpage/storage/cache/709ea4910f97137471e3e0d7d5f89427df3e7a4d.png/KR173%20KR174_list.png",
@@ -215,7 +215,7 @@
         "Obstacle avoidance"
       ],
       "price": 4249.99,
-      "wasPrice": 8499.99,
+      "wasPrice": null,
       "inStock": true,
       "url": "https://www.kress.com/en-us/kress-rtk%e2%81%bf-3-acre-robotic-lawn-mower-with-oas-obstacle-avoidance-system-kr233/",
       "image": "https://www.kress.com/wp-content/plugins/woocommerce-onpage/storage/cache/e97ea3c85c20c7649a04711bf149f3ebd8a0ed73.png/KR233%20KR236_list.png",
@@ -231,7 +231,7 @@
         "Obstacle avoidance"
       ],
       "price": 6899.99,
-      "wasPrice": 13799.99,
+      "wasPrice": null,
       "inStock": true,
       "url": "https://www.kress.com/en-us/kress-rtk%e2%81%bf-6-acre-robotic-lawn-mower-with-oas-obstacle-avoidance-system-kr236/",
       "image": "https://www.kress.com/wp-content/plugins/woocommerce-onpage/storage/cache/e97ea3c85c20c7649a04711bf149f3ebd8a0ed73.png/KR233%20KR236_list.png",
@@ -271,5 +271,5 @@
       "description": "Redefining precision in lawn care with Kress RTKⁿ technology, the KR236S robotic lawn mower introduces satellite-guided, centimeter-level accuracy without the need for any property-specific stationary antennas, and it also improved the cutting motor and driving motor, equipped with V-Wheel which enhanced ground grip.Engineered for expansive landscapes, it manicures areas up to 9 acres with a stripe-perfect finish. Equipped with dual-layer razor sharp blades and obstacle avoidance system, the KR236S operates efficiently under any conditions. Its MAP™ (Mowing Action Plan) provides seamless management of every turf complexity."
     }
   ],
-  "updatedAt": "2026-12-10T01:13:51.218Z"
+  "updatedAt": "2026-12-11T04:02:04.148Z"
 }
