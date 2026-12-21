@@ -1,6 +1,6 @@
 {
   "source": "https://www.kress.com/en-us/robotic-lawn-mowers/",
-  "checkedAt": "2026-12-20T15:55:07.068Z",
+  "checkedAt": "2026-12-21T20:00:31.135Z",
   "count": 16,
   "robots": [
     {
@@ -14,11 +14,11 @@
       "inStock": true,
       "url": "https://www.kress.com/en-us/kress-voyager-robotic-lawn-mower-kr800/",
       "image": "https://www.kress.com/wp-content/plugins/woocommerce-onpage/storage/cache/f956ba66733a365dcf810784331353e08bc6314b.png/KR800%20List.png",
-      "description": ""
+      "description": "Kress Voyager 40'' is a fully autonomous commercial mower that travels with your crews. Turn one two-person mowing crew into two independent operations, freeing your team from spending the day riding a zero-turn mower.Designed for efficient commercial mowing, Voyager 40'' covers up to 7 acres per charge and offers up to 8 hours of operating time, helping landscaping businesses maintain more ground and increase daily productivity.From hotels and office complexes to parks, residential communities and equestrian facilities, Voyager delivers autonomous mowing across a wide range of commercial properties."
     },
     {
       "sku": "KR804",
-      "name": "Voyager 60'' robotic lawn mower",
+      "name": "Voyager 60'' robotic mower",
       "line": "Commercial & Golf",
       "acres": null,
       "features": [
@@ -29,7 +29,7 @@
       "inStock": true,
       "url": "https://www.kress.com/en-us/kress-voyager-60-robotic-lawn-mower-kr804/",
       "image": "https://www.kress.com/wp-content/plugins/woocommerce-onpage/storage/cache/6a44b2627c491c14bcd913ef45b60e9e1e9eeb6a.png/KR804%20KR804E%20List.png",
-      "description": ""
+      "description": "Kress Voyager 60'' is a fully autonomous commercial mower built to transform large-scale mowing operations. Travelling with your crews, it turns one two-person mowing crew into two independent operations, eliminating the need for an operator to spend the day riding a zero-turn mower.Built for high-output commercial mowing, Voyager 60'' covers up to 19 acres per charge and offers up to 12 hours of operating time. Its wider cutting deck and extended operating capability help landscaping businesses manage extensive properties with greater efficiency.Ideal for large hotels, business parks, public parks, residential communities, equestrian facilities and other expansive commercial grounds."
     },
     {
       "sku": "KR238G",
@@ -271,5 +271,5 @@
       "description": "Redefining precision in lawn care with Kress RTKⁿ technology, the KR236S robotic lawn mower introduces satellite-guided, centimeter-level accuracy without the need for any property-specific stationary antennas, and it also improved the cutting motor and driving motor, equipped with V-Wheel which enhanced ground grip.Engineered for expansive landscapes, it manicures areas up to 9 acres with a stripe-perfect finish. Equipped with dual-layer razor sharp blades and obstacle avoidance system, the KR236S operates efficiently under any conditions. Its MAP™ (Mowing Action Plan) provides seamless management of every turf complexity."
     }
   ],
-  "updatedAt": "2026-12-11T04:02:04.148Z"
+  "updatedAt": "2026-12-21T20:00:31.135Z"
 }
